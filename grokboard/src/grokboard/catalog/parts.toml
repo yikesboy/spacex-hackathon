@@ -1,0 +1,145 @@
+# Eighteen KiCad 10 stock parts. Power symbols are schematic-only.
+
+[[part]]
+id = "resistor"
+role = "resistor"
+symbol_lib_id = "Device:R"
+footprint_lib_id = "Resistor_SMD:R_0805_2012Metric"
+placeable = true
+keywords = ["resistor", "resistance", "ohm", "series", "pullup", "pulldown"]
+
+[[part]]
+id = "capacitor"
+role = "capacitor"
+symbol_lib_id = "Device:C"
+footprint_lib_id = "Capacitor_SMD:C_0805_2012Metric"
+placeable = true
+keywords = ["capacitor", "cap", "decoupling", "bypass", "100n"]
+
+[[part]]
+id = "polarized_capacitor"
+role = "polarized_capacitor"
+symbol_lib_id = "Device:C_Polarized"
+footprint_lib_id = "Capacitor_SMD:C_Elec_6.3x5.4"
+placeable = true
+keywords = ["polarized", "electrolytic", "bulk", "capacitor"]
+
+[[part]]
+id = "led"
+role = "led"
+symbol_lib_id = "Device:LED"
+footprint_lib_id = "LED_SMD:LED_0805_2012Metric"
+placeable = true
+keywords = ["led", "light", "indicator", "status"]
+
+[[part]]
+id = "diode"
+role = "diode"
+symbol_lib_id = "Device:D"
+footprint_lib_id = "Diode_SMD:D_SOD-123"
+placeable = true
+keywords = ["diode", "rectifier"]
+
+[[part]]
+id = "pushbutton"
+role = "pushbutton"
+symbol_lib_id = "Switch:SW_Push"
+footprint_lib_id = "Button_Switch_THT:SW_PUSH_6mm"
+placeable = true
+keywords = ["pushbutton", "button", "switch", "reset"]
+
+[[part]]
+id = "pin_header"
+role = "pin_header"
+symbol_lib_id = "Connector:Conn_01x06_Pin"
+footprint_lib_id = "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
+placeable = true
+keywords = ["header", "pin", "connector", "gpio"]
+
+[[part]]
+id = "barrel_jack"
+role = "barrel_jack"
+symbol_lib_id = "Connector:Barrel_Jack"
+footprint_lib_id = "Connector_BarrelJack:BarrelJack_CUI_PJ-063AH_Horizontal"
+placeable = true
+keywords = ["barrel", "jack", "dc", "power input"]
+
+[[part]]
+id = "regulator"
+role = "regulator"
+symbol_lib_id = "Regulator_Linear:L7805"
+footprint_lib_id = "Package_TO_SOT_THT:TO-220-3_Vertical"
+placeable = true
+keywords = ["regulator", "linear", "ldo", "3.3", "5v", "7805"]
+
+[[part]]
+id = "mcu"
+role = "mcu"
+symbol_lib_id = "MCU_Microchip_ATmega:ATmega328P-P"
+footprint_lib_id = "Package_DIP:DIP-28_W7.62mm"
+placeable = true
+keywords = ["mcu", "microcontroller", "atmega", "atmega328", "avr"]
+
+[[part]]
+id = "crystal"
+role = "crystal"
+symbol_lib_id = "Device:Crystal"
+footprint_lib_id = "Crystal:Crystal_HC49-U_Vertical"
+placeable = true
+keywords = ["crystal", "oscillator", "clock", "16mhz"]
+
+[[part]]
+id = "ferrite"
+role = "ferrite"
+symbol_lib_id = "Device:FerriteBead"
+footprint_lib_id = "Inductor_SMD:L_0805_2012Metric"
+placeable = true
+keywords = ["ferrite", "bead", "inductor"]
+
+[[part]]
+id = "nmos"
+role = "nmos"
+symbol_lib_id = "Transistor_FET:Q_NMOS_GDS"
+footprint_lib_id = "Package_TO_SOT_SMD:SOT-23"
+placeable = true
+keywords = ["nmos", "mosfet", "n-channel", "transistor"]
+
+[[part]]
+id = "mounting_hole"
+role = "mounting_hole"
+symbol_lib_id = "Mechanical:MountingHole"
+footprint_lib_id = "MountingHole:MountingHole_2.2mm_M2"
+placeable = true
+keywords = ["mounting", "hole", "mechanical"]
+
+[[part]]
+id = "gnd"
+role = "power_ground"
+symbol_lib_id = "power:GND"
+footprint_lib_id = ""
+placeable = false
+keywords = ["gnd", "ground", "0v"]
+
+[[part]]
+id = "p5v"
+role = "power_5v"
+symbol_lib_id = "power:+5V"
+footprint_lib_id = ""
+placeable = false
+keywords = ["5v", "+5v", "supply"]
+
+[[part]]
+id = "p3v3"
+role = "power_3v3"
+symbol_lib_id = "power:+3V3"
+footprint_lib_id = ""
+placeable = false
+keywords = ["3.3v", "3v3", "+3v3"]
+
+[[part]]
+id = "pwr_flag"
+role = "power_flag"
+symbol_lib_id = "power:PWR_FLAG"
+footprint_lib_id = ""
+placeable = false
+keywords = ["pwr_flag", "power flag"]

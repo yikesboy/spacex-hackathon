@@ -1,0 +1,30 @@
+[project]
+name = "grokboard"
+version = "0.1.0"
+description = "Generate a validated two-layer KiCad board from a text request."
+readme = "README.md"
+authors = [
+    { name = "JL", email = "115737916+yikesboy@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "kiutils>=1.4.8",
+    "pydantic>=2",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+grokboard = "grokboard.pipeline:main"
+
+[tool.uv]
+package = true
+python-preference = "only-system"
+
+[build-system]
+requires = ["uv_build>=0.11.21,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
