@@ -1,5 +1,5 @@
 {
-  description = "KiCad from nixpkgs";
+  description = "KiCad and Spec Kit from nixpkgs";
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
@@ -17,12 +17,16 @@
     {
       packages = forAllSystems (pkgs: {
         inherit (pkgs) kicad;
+        spec-kit = pkgs."spec-kit";
         default = pkgs.kicad;
       });
 
       devShells = forAllSystems (pkgs: {
         default = pkgs.mkShell {
-          packages = [ pkgs.kicad ];
+          packages = [
+            pkgs.kicad
+            pkgs."spec-kit"
+          ];
         };
       });
     };
