@@ -16,7 +16,9 @@ MAX_REPAIRS = 3
 
 _INSTRUCTIONS = (
     "Replace the circuit with one complete CircuitSpec. "
-    "Use only catalog ids from the payload. "
+    "Use only placeable catalog ids. Do not emit gnd, p5v, p3v3, or pwr_flag as parts. "
+    "If a violation says two courtyards overlap or a part is off the board, move those parts. "
+    "Keep at least 2 mm between courtyard boxes and at least 2 mm inside the outline. "
     "Do not return KiCad S-expressions, .dsn, .ses, track points, or via coordinates. "
     "Keep layer_count at 2 and the outline rectangular."
 )

@@ -134,8 +134,8 @@ def test_pcb_session_sends_the_png_and_omits_max_turns(tmp_path: Path, monkeypat
     raw = argv[argv.index("--prompt-json") + 1]
     blocks = json.loads(raw)
     assert blocks[0]["type"] == "image"
-    assert blocks[0]["source"]["media_type"] == "image/png"
-    assert blocks[0]["source"]["data"]
+    assert blocks[0]["mimeType"] == "image/png"
+    assert blocks[0]["data"]
     assert blocks[1]["type"] == "text"
     assert "outline 0 0 10 10" in blocks[1]["text"]
     assert recorded["has_api_key"] is False

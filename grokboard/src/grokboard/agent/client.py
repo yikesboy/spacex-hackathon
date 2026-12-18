@@ -157,11 +157,8 @@ def _content_blocks(text: str, image: Path | None) -> str:
         blocks.append(
             {
                 "type": "image",
-                "source": {
-                    "type": "base64",
-                    "media_type": "image/png",
-                    "data": encoded,
-                },
+                "data": encoded,
+                "mimeType": "image/png",
             }
         )
     blocks.append({"type": "text", "text": text})

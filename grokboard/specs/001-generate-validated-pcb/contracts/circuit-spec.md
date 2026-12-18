@@ -82,7 +82,7 @@ points.
 
 Several turns. `--prompt-json` carries two content blocks:
 
-1. An image block for `render.png` (base64 PNG).
+1. An image block for `render.png`: `{"type":"image","mimeType":"image/png","data":"<base64>"}`.
 2. A text block listing each reference and its courtyard box in millimeters,
    plus the outline rectangle.
 
